@@ -3,194 +3,374 @@ tap "homebrew/bundle"
 tap "homebrew/cask"
 tap "homebrew/core"
 tap "homebrew/services"
-tap "norwoodj/tap"
-tap "openfga/tap"
 tap "txn2/tap"
-brew "zstd"
-brew "libtiff"
-brew "jpeg-xl"
-brew "webp"
+# Codec library for encoding and decoding AV1 video streams
 brew "aom"
-brew "openssl@3"
+# C library implementing the SSH2 protocol
 brew "libssh2"
+# Cryptography and SSL/TLS Toolkit
+brew "openssl@3"
+# Download with resuming and segmented downloading
 brew "aria2"
+# Extendable version manager with support for Ruby, Node.js, Erlang & more
 brew "asdf"
-brew "openssl@1.1"
+# Interpreted, interactive, object-oriented programming language
 brew "python@3.10"
+# Shell extension to jump to frequently used directories
 brew "autojump"
-brew "azure-cli"
+# Zstandard is a real-time compression algorithm
+brew "zstd"
+# Microsoft Azure CLI 2.0
+brew "azure-cli", link: false
+# Clone of cat(1) with syntax highlighting and Git integration
 brew "bat"
+# User-friendly launcher for Bazel
 brew "bazelisk"
+# High performance key/value database
 brew "berkeley-db", link: true
+# Software library to render fonts
 brew "freetype"
+# Core application library for C
 brew "glib"
+# Vector graphics library with cross-device output support
 brew "cairo"
-brew "cmake"
-brew "p11-kit"
-brew "unbound"
-brew "gnutls"
+# OpenType text shaping engine
 brew "harfbuzz"
-brew "openjpeg"
-brew "libass"
-brew "librist"
-brew "libssh"
-brew "pango"
-brew "srt"
-brew "tesseract"
-brew "cmus"
-brew "cog"
-brew "croc"
-brew "cryptography"
-brew "dbmate"
-brew "deno"
-brew "duckdb"
-brew "duti"
-brew "ffmpeg"
-brew "fish"
-brew "fnm"
-brew "fzf"
+# TIFF library and utilities
+brew "libtiff"
+# New file format for still image compression
+brew "jpeg-xl"
+# Library for encoding and decoding .avif files
 brew "libavif"
+# Fork/variant of Cataclysm Roguelike
+brew "cataclysm"
+# Cross-platform make
+brew "cmake"
+# Play, record, convert, and stream select audio and video codecs
+brew "ffmpeg"
+# Music player with an ncurses based interface
+brew "cmus"
+# Containers for machine learning
+brew "cog"
+# GNU File, Shell, and Text utilities
+brew "coreutils"
+# Securely send things from one computer to another
+brew "croc"
+# Cryptographic recipes and primitives for Python
+brew "cryptography"
+# Lightweight, framework-agnostic database migration tool
+brew "dbmate"
+# Secure runtime for JavaScript and TypeScript
+brew "deno"
+# Embeddable SQL OLAP Database Management System
+brew "duckdb"
+# Select default apps for documents and URL schemes on macOS
+brew "duti"
+# User-friendly command-line shell for UNIX-like operating systems
+brew "fish"
+# Fast and simple Node.js version manager
+brew "fnm"
+# Command-line fuzzy finder written in Go
+brew "fzf"
+# Graphics library to dynamically manipulate images
 brew "gd"
+# Toolkit for image loading and pixel buffer manipulation
 brew "gdk-pixbuf"
+# GitHub command-line tool
 brew "gh"
+# Library for JPEG-2000 image manipulation
+brew "openjpeg"
+# Framework for layout and rendering of i18n text
+brew "pango"
+# OCR (Optical Character Recognition) engine
+brew "tesseract"
+# Interpreter for PostScript and PDF
 brew "ghostscript"
+# Distributed revision control system
 brew "git"
+# Enable transparent encryption/decryption of files in a git repo
 brew "git-crypt"
+# Git extension for versioning large files
 brew "git-lfs"
+# Library to load and enumerate PKCS#11 modules
+brew "p11-kit"
+# GNU Transport Layer Security (TLS) Library
+brew "gnutls"
+# GNU Privacy Guard (OpenPGP)
 brew "gnupg"
+# Open source programming language to build simple/reliable/efficient software
 brew "go"
+# Package compiler and linker metadata toolkit
 brew "pkgconf"
+# Generate introspection data for GObject libraries
 brew "gobject-introspection"
+# Library access to GnuPG
 brew "gpgme"
+# Image manipulation
 brew "netpbm"
+# GNU triangulated surface library
 brew "gts"
+# Library to render SVG files using Cairo
 brew "librsvg"
+# Graph visualization software from AT&T and Bell Labs
 brew "graphviz"
+# GNU Ubiquitous Intelligent Language for Extensions
 brew "guile"
+# Client library for huggingface.co hub
+brew "hf"
+# Improved top (interactive process viewer)
 brew "htop"
-brew "shared-mime-info"
+# ISO/IEC 23008-12:2017 HEIF file format decoder and encoder
 brew "libheif"
+# Tools and libraries to manipulate images in select formats
 brew "imagemagick"
+# Friendly PIL fork (Python Imaging Library)
 brew "pillow"
+# Tools for and transforming and inspecting PDF files
 brew "qpdf"
+# Convert images to PDF via direct JPEG inclusion
 brew "img2pdf"
+# Lightweight and flexible command-line JSON processor
 brew "jq"
+# Kubernetes CLI To Manage Your Clusters In Style!
 brew "k9s"
+# Kubernetes command-line interface
 brew "kubernetes-cli"
+# Template-free customization of Kubernetes YAML manifests
 brew "kustomize"
+# Subtitle renderer for the ASS/SSA subtitle format
+brew "libass"
+# Portable Foreign Function Interface library
 brew "libffi"
+# X.Org: pthread-stubs.pc
 brew "libpthread-stubs"
+# Library for reading RAW files from digital photo cameras
 brew "libraw"
+# Reliable Internet Stream Transport (RIST)
+brew "librist"
+# C library SSHv1/SSHv2 client and server protocols
+brew "libssh"
+# GNOME XML library
 brew "libxml2", link: true
-brew "llvm"
+# Development kit for the Java programming language
 brew "openjdk"
+# Java-based project management
 brew "maven"
+# IPA dictionary compiled for MeCab
 brew "mecab-ipadic"
+# Graphics Library
+brew "mesa"
+# Minimalist GNU for Windows and GCC cross-compilers
+brew "mingw-w64"
+# Ambitious Vim-fork focused on extensibility and agility
 brew "neovim"
+# Small build system for use with gyp or CMake
 brew "ninja"
+# Package for scientific computing with Python
 brew "numpy"
+# Modern shell for the GitHub era
 brew "nushell"
+# Post-processing for scanned/photocopied books
 brew "unpaper"
+# Adds an OCR text layer to scanned PDF files
 brew "ocrmypdf"
+# Generate clients, server & docs from an OpenAPI spec (v2, v3)
 brew "openapi-generator"
+# Cryptography and SSL/TLS Toolkit
+brew "openssl@1.1"
+# Open Visual Inference And Optimization toolkit for AI inference
 brew "openvino"
+# Highly capable, feature-rich programming language
 brew "perl"
+# Execute binaries from Python packages in isolated environments
 brew "pipx"
+# Paste PNG into files
 brew "pngpaste"
+# PDF rendering library (based on the xpdf-3.0 code base)
 brew "poppler"
+# Python version management
 brew "pyenv"
-brew "python-lxml"
+# Command-line YAML and XML processor that wraps jq
+brew "python-yq"
+# Interpreted, interactive, object-oriented programming language
 brew "python@3.11"
+# Interpreted, interactive, object-oriented programming language
 brew "python@3.9"
+# Generic machine emulator and virtualizer
 brew "qemu"
+# Cross-platform application and UI framework
 brew "qt"
+# Install various Ruby versions and implementations
 brew "ruby-build"
+# Ruby version manager
 brew "rbenv"
+# Rust toolchain installer
 brew "rustup"
+# Fast and accurate code counter with complexity and COCOMO estimates
 brew "scc"
+# Database of common MIME types
+brew "shared-mime-info"
+# SOund eXchange: universal sound sample translator
 brew "sox"
+# Secure Reliable Transport
+brew "srt"
+# CLI for extracting streams from various websites to a video player
 brew "streamlink"
+# Generate clients, server stubs, and docs from an OpenAPI spec
 brew "swagger-codegen"
+# Send macOS User Notifications from the command-line
 brew "terminal-notifier"
+# Enables extra languages support for Tesseract
 brew "tesseract-lang"
+# Program that allows you to count code, quickly
 brew "tokei"
+# Display directories as trees (with optional color/HTML output)
 brew "tree"
+# Validating, recursive, caching DNS resolver
+brew "unbound"
+# Web Assembly Binary Toolkit
 brew "wabt"
+# Your favorite rust -> wasm workflow tool!
 brew "wasm-pack"
+# High performance WebAssembly interpreter
 brew "wasm3"
+# Executes a program periodically, showing output fullscreen
 brew "watch"
+# Internet file retriever
 brew "wget"
+# Automatic workarounds for problems in Wine
 brew "winetricks"
-brew "norwoodj/tap/helm-docs"
-brew "openfga/tap/fga"
-brew "txn2/tap/kubefwd"
+# Feature-rich command-line audio/video downloader
+brew "yt-dlp"
+# Sound and music editor
 cask "ableton-live-suite"
 cask "aethersx2"
+# Application uninstaller
 cask "appcleaner"
+# Multi-track audio editor and recorder
 cask "audacity"
+# Microsoft Azure CLI 2.0
+cask "azure-cli"
+# Universal game trainer
 cask "bit-slicer"
+# Digital audio workstation
 cask "bitwig-studio"
+# Virtual Audio Driver
 cask "blackhole-16ch"
+# Virtual Audio Driver
 cask "blackhole-2ch"
+# 3D creation suite
 cask "blender"
-cask "calibre"
+# Use your phone as a high-quality webcam with image tuning controls
 cask "camo-studio"
-cask "chromedriver"
-cask "cursor"
+# Voice and text chat software
 cask "discord"
+# Fork of the DOSBox project
 cask "dosbox-x-app"
+# Client for the Dropbox cloud storage service
 cask "dropbox"
+# Find files, folders, or contents in any file
+cask "easyfind"
+# Monospaced coding typeface with ligatures for programming operators
 cask "font-fira-code"
+# Narrow monospaced coding typeface with configurable character shapes
 cask "font-iosevka"
+# Sans serif typeface for Chinese, Japanese and Korean
 cask "font-noto-sans-cjk"
+# Serif typeface for Chinese, Japanese and Korean
 cask "font-noto-serif-cjk"
+# Geometric sans serif typeface for Latin and Cyrillic
 cask "font-raleway"
+# Sans serif and coding typefaces for Chinese, Japanese and Korean
 cask "font-sarasa-gothic"
+# Condensed, oblique sans serif for Simplified Chinese
 cask "font-smiley-sans"
+# Terminal emulator that uses platform-native UI and GPU acceleration
 cask "ghostty"
+# Web browser
 cask "google-chrome"
+# Write, edit, and chat about your code with AI
+cask "grok-build-app"
+# Open-source video transcoder
 cask "handbrake-app"
+# Utility to hide menu bar items
 cask "hiddenbar"
+# Free and open-source media player
 cask "iina"
+# Tool to optimise images to a smaller size
 cask "imageoptim"
+# IDE for Java development - community edition
 cask "intellij-idea-ce"
+# Menu bar calendar
 cask "itsycal"
+# Keyboard customiser
 cask "karabiner-elements"
+# Tool to prevent the system from going into sleep mode
 cask "keepingyouawake"
+# GPU-based terminal emulator
 cask "kitty"
-cask "logseq"
+# Create, edit, browse SQLite databases
+cask "letos"
+# Privacy-first, open-source platform for knowledge sharing and management
+cask "logseq-og"
+# Clipboard manager
 cask "maccy"
+# Full TeX Live distribution without GUI applications
 cask "mactex-no-gui"
+# Display MIDI signals going in and out of your computer
 cask "midi-monitor"
-cask "milkytracker"
+# Minimal installer for conda
 cask "miniconda"
+# Intercept, modify, replay, save HTTP/S traffic
 cask "mitmproxy"
+# File patching utility
 cask "multipatch"
+# Retro video game emulation
 cask "openemu@experimental"
+# WebKit based web browser
 cask "orion"
+# Visual programming language for multimedia
 cask "pd"
+# G-code generator for 3D printers (RepRap, Makerbot, Ultimaker etc.)
 cask "prusaslicer"
-cask "qlvideo"
+# Thumbnails, static previews, cover art and metadata for video files
+cask "quicklook-video"
+# Modern programming language in the Lisp/Scheme family
 cask "racket"
+# Kubernetes and container management on the desktop
 cask "rancher"
+# Comic viewer/reader
 cask "simple-comic"
+# Displays all open files and sockets in use by all running processes
 cask "sloth"
+# File sharing network
 cask "soulseek"
-cask "sqlitestudio"
+# System monitor for the menu bar
 cask "stats"
+# Modular synthesiser
 cask "sunvox"
+# Web browser
 cask "thebrowsercompany-dia"
+# Tool for creating dynamic digital art
 cask "touchdesigner"
+# Google Chromium, sans integration with Google
 cask "ungoogled-chromium"
+# Development environment
 cask "vagrant"
+# Gives Vagrant VMware plugin access to various VMware functionalities
 cask "vagrant-vmware-utility"
+# Open-source code editor
 cask "visual-studio-code"
+# Create, manage, and run virtual machines
 cask "vmware-fusion"
+# Rust-based terminal
 cask "warp"
-cask "webtorrent"
-cask "gcenx/wine/wine-crossover"
+cask "wine-crossover"
+# Network protocol analyzer
 cask "wireshark-app"
+# Comic reader
 cask "yacreader"
+# Video communication and virtual meeting platform
 cask "zoom"
 vscode "ahmadalli.vscode-nginx-conf"
 vscode "albert.tabout"
@@ -213,7 +393,6 @@ vscode "eamodio.gitlens"
 vscode "esbenp.prettier-vscode"
 vscode "foxundermoon.shell-format"
 vscode "gera2ld.markmap-vscode"
-vscode "github.copilot-chat"
 vscode "github.vscode-pull-request-github"
 vscode "golang.go"
 vscode "hashicorp.terraform"
@@ -275,7 +454,6 @@ vscode "slevesque.shader"
 vscode "sorbet.sorbet-vscode-extension"
 vscode "spmeesseman.vscode-taskexplorer"
 vscode "streetsidesoftware.code-spell-checker"
-vscode "tamasfe.even-better-toml"
 vscode "tidalcycles.vscode-tidalcycles"
 vscode "twxs.cmake"
 vscode "vscjava.migrate-java-to-azure"
@@ -284,7 +462,6 @@ vscode "vscjava.vscode-java-debug"
 vscode "vscjava.vscode-java-dependency"
 vscode "vscjava.vscode-java-pack"
 vscode "vscjava.vscode-java-test"
-vscode "vscjava.vscode-java-upgrade"
 vscode "vscjava.vscode-maven"
 vscode "vscodevim.vim"
 vscode "wayou.vscode-todo-highlight"
@@ -304,3 +481,6 @@ go "github.com/cweill/gotests/gotests"
 go "github.com/josharian/impl"
 go "github.com/noprostudio/mencius-backend"
 go "honnef.co/go/tools/cmd/staticcheck"
+npm "bun"
+npm "chimera-voice"
+npm "corepack"
